@@ -1,0 +1,40 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "Documentation Portal API",
+        "description": "API for the documentation portal.",
+        "version": "1.0.0"
+    },
+    "paths": {
+        "/docs": {
+            "get": {
+                "summary": "Get all documents",
+                "responses": {
+                    "200": {
+                        "description": "A list of documents"
+                    }
+                }
+            }
+        },
+        "/search": {
+            "get": {
+                "summary": "Search documents",
+                "parameters": [
+                    {
+                        "name": "q",
+                        "in": "query",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Search results"
+                    }
+                }
+            }
+        }
+    }
+}

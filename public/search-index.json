@@ -1,0 +1,30 @@
+[
+    {
+        "slug": "introduction",
+        "title": "Introduction",
+        "content": "Welcome to the Next.js Documentation Portal. This portal is designed to be high-performance and accessible in multiple languages.",
+        "version": "v1",
+        "locale": "en"
+    },
+    {
+        "slug": "introduction",
+        "title": "Introducción",
+        "content": "Bienvenido al Portal de Documentación de Next.js. Este portal está diseñado para ser de alto rendimiento y accesible en varios idiomas.",
+        "version": "v1",
+        "locale": "es"
+    },
+    {
+        "slug": "introduction",
+        "title": "Introduction",
+        "content": "Bienvenue sur le Portail de Documentation Next.js. Ce portail est conçu pour être performant et accessible en plusieurs langues.",
+        "version": "v1",
+        "locale": "fr"
+    },
+    {
+        "slug": "introduction",
+        "title": "Einführung",
+        "content": "Willkommen im Next.js Dokumentationsportal. Dieses Portal ist auf hohe Leistung ausgelegt und in mehreren Sprachen verfügbar.",
+        "version": "v1",
+        "locale": "de"
+    }
+]
